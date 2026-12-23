@@ -76,7 +76,6 @@ I'm interested in turning ideas and business needs into professional digital sol
         <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql&amp;perline=5&amp;theme=light">
         <img src="https://skillicons.dev/icons?i=mysql&amp;perline=5&amp;theme=light" width="40" alt="MySQL">
       </picture><br>
-      MySQL
     </td>
   </tr>
   <tr>

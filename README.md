@@ -4,21 +4,7 @@
 
 Futuro desenvolvedor full stack.
 
-```mermaid
-%%{init: {"flowchart": {"curve": "linear", "rankSpacing": 24, "nodeSpacing": 16, "padding": 8}}}%%
-flowchart LR
-    accTitle: Telas, API e banco de dados
-    accDescr: As telas Web, Mobile e Desktop, em laranja, se ligam à mesma API, e a API se liga ao banco SQL.
-    web[Web] --- api((API))
-    mobile[Mobile] --- api
-    desktop[Desktop] --- api
-    api --- sql[(SQL)]
-    classDef tela fill:#b85a00,stroke:#b85a00,color:#ffffff
-    classDef base fill:#ffffff,stroke:#b85a00,stroke-width:3px,color:#1f2328
-    class web,mobile,desktop tela
-    class api,sql base
-    linkStyle default stroke:#b85a00,stroke-width:4px
-```
+<img src="tela.svg" width="800" alt="Uma janela de navegador em localhost:3000 mostra o rascunho de uma página, com caixas tracejadas e medidas. Em poucos segundos o rascunho vira a tela pronta: título, texto, botão laranja e componentes de interface.">
 
 Dos planos, para as telas.
 
@@ -54,9 +40,9 @@ Tenho interesse em transformar ideias e necessidades de negócios em soluções 
     <th scope="row" align="left">Web</th>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,vite,tailwind,vitest,sentry&amp;perline=5&amp;theme=dark">
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,vite,tailwind,vitest,sentry&amp;perline=5&amp;theme=light">
-        <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,vite,tailwind,vitest,sentry&amp;perline=5&amp;theme=light" width="228" alt="TypeScript, JavaScript, HTML, CSS, React, Next.js, Vite, Tailwind CSS, Vitest, Sentry">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Cvitest%2Csentry&amp;perline=5&amp;theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Cvitest%2Csentry&amp;perline=5&amp;theme=light">
+        <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Cvitest%2Csentry&amp;perline=5&amp;theme=light" width="228" alt="TypeScript, JavaScript, HTML, CSS, React, Next.js, Vite, Tailwind CSS, Vitest, Sentry">
       </picture><br>
       TypeScript, JavaScript, HTML, CSS, React, Next.js, Vite, Tailwind CSS, Vitest, Sentry
     </td>
@@ -65,9 +51,9 @@ Tenho interesse em transformar ideias e necessidades de negócios em soluções 
     <th scope="row" align="left">Mobile</th>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,dart&amp;perline=5&amp;theme=dark">
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter,dart&amp;perline=5&amp;theme=light">
-        <img src="https://skillicons.dev/icons?i=flutter,dart&amp;perline=5&amp;theme=light" width="87" alt="Flutter, Dart">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter%2Cdart&amp;perline=5&amp;theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter%2Cdart&amp;perline=5&amp;theme=light">
+        <img src="https://skillicons.dev/icons?i=flutter%2Cdart&amp;perline=5&amp;theme=light" width="87" alt="Flutter, Dart">
       </picture><br>
       Flutter, Dart
     </td>
@@ -76,9 +62,9 @@ Tenho interesse em transformar ideias e necessidades de negócios em soluções 
     <th scope="row" align="left">Desktop</th>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tauri,rust&amp;perline=5&amp;theme=dark">
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=tauri,rust&amp;perline=5&amp;theme=light">
-        <img src="https://skillicons.dev/icons?i=tauri,rust&amp;perline=5&amp;theme=light" width="87" alt="Tauri, Rust">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tauri%2Crust&amp;perline=5&amp;theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=tauri%2Crust&amp;perline=5&amp;theme=light">
+        <img src="https://skillicons.dev/icons?i=tauri%2Crust&amp;perline=5&amp;theme=light" width="87" alt="Tauri, Rust">
       </picture><br>
       Tauri, Rust
     </td>
@@ -87,9 +73,9 @@ Tenho interesse em transformar ideias e necessidades de negócios em soluções 
     <th scope="row" align="left">API</th>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,java,spring,maven,discordjs&amp;perline=5&amp;theme=dark">
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,java,spring,maven,discordjs&amp;perline=5&amp;theme=light">
-        <img src="https://skillicons.dev/icons?i=nodejs,java,spring,maven,discordjs&amp;perline=5&amp;theme=light" width="228" alt="Node.js, Java, Spring Boot, Maven, discord.js">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cjava%2Cspring%2Cmaven%2Cdiscordjs&amp;perline=5&amp;theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Cjava%2Cspring%2Cmaven%2Cdiscordjs&amp;perline=5&amp;theme=light">
+        <img src="https://skillicons.dev/icons?i=nodejs%2Cjava%2Cspring%2Cmaven%2Cdiscordjs&amp;perline=5&amp;theme=light" width="228" alt="Node.js, Java, Spring Boot, Maven, discord.js">
       </picture><br>
       Node.js, Java, Spring Boot, Maven, discord.js
     </td>
@@ -98,9 +84,9 @@ Tenho interesse em transformar ideias e necessidades de negócios em soluções 
     <th scope="row" align="left">SQL</th>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,sqlite&amp;perline=5&amp;theme=dark">
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql,sqlite&amp;perline=5&amp;theme=light">
-        <img src="https://skillicons.dev/icons?i=mysql,sqlite&amp;perline=5&amp;theme=light" width="87" alt="MySQL, SQLite">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Csqlite&amp;perline=5&amp;theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql%2Csqlite&amp;perline=5&amp;theme=light">
+        <img src="https://skillicons.dev/icons?i=mysql%2Csqlite&amp;perline=5&amp;theme=light" width="87" alt="MySQL, SQLite">
       </picture><br>
       MySQL, SQLite
     </td>
@@ -109,9 +95,9 @@ Tenho interesse em transformar ideias e necessidades de negócios em soluções 
     <th scope="row" align="left">Infra</th>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,nginx,githubactions,git,github&amp;perline=5&amp;theme=dark">
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,nginx,githubactions,git,github&amp;perline=5&amp;theme=light">
-        <img src="https://skillicons.dev/icons?i=docker,nginx,githubactions,git,github&amp;perline=5&amp;theme=light" width="228" alt="Docker, Nginx, GitHub Actions, Git, GitHub">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cnginx%2Cgithubactions%2Cgit%2Cgithub&amp;perline=5&amp;theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Cnginx%2Cgithubactions%2Cgit%2Cgithub&amp;perline=5&amp;theme=light">
+        <img src="https://skillicons.dev/icons?i=docker%2Cnginx%2Cgithubactions%2Cgit%2Cgithub&amp;perline=5&amp;theme=light" width="228" alt="Docker, Nginx, GitHub Actions, Git, GitHub">
       </picture><br>
       Docker, Nginx, GitHub Actions, Git, GitHub
     </td>
@@ -120,9 +106,9 @@ Tenho interesse em transformar ideias e necessidades de negócios em soluções 
     <th scope="row" align="left"><span lang="pt-BR">Outros</span><br>Other</th>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma,vscode,python,lua,bash&amp;perline=5&amp;theme=dark">
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=figma,vscode,python,lua,bash&amp;perline=5&amp;theme=light">
-        <img src="https://skillicons.dev/icons?i=figma,vscode,python,lua,bash&amp;perline=5&amp;theme=light" width="228" alt="Figma, VS Code, Python, Lua, Bash">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma%2Cvscode%2Cpython%2Clua%2Cbash&amp;perline=5&amp;theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=figma%2Cvscode%2Cpython%2Clua%2Cbash&amp;perline=5&amp;theme=light">
+        <img src="https://skillicons.dev/icons?i=figma%2Cvscode%2Cpython%2Clua%2Cbash&amp;perline=5&amp;theme=light" width="228" alt="Figma, VS Code, Python, Lua, Bash">
       </picture><br>
       Figma, VS Code, Python, Lua, Bash
     </td>

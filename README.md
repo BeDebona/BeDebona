@@ -2,7 +2,7 @@
 
 # Bernardo Debona
 
-<img src="tela.svg" width="800" alt="Futuro desenvolvedor full stack. Dos planos, para as telas. Folha de desenho técnico em que a planta vira três projetos de exemplo, cada um na cor da sua linguagem: a página de uma bicicleta urbana, feita com React e Next.js, onde o cliente escolhe a cor azul e põe a bicicleta na sacola; um app de corrida, feito com Flutter, que acompanha a corrida no mapa e comemora os 5 km, com o dock de navegação ampliado em detalhe; e um painel de administração, feito com Tauri, com indicadores, receita por plano em colunas, contas por plano em rosca, usuários ativos em linha e uma conta nova entrando na lista. Ao lado, a paleta: azul do TypeScript, verde do Dart e cobre do Rust.">
+<img src="tela.svg" width="800">
 
 ## Sobre mim
 

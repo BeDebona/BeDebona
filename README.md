@@ -2,16 +2,18 @@
 
 # Bernardo Debona
 
-Futuro desenvolvedor full stack.
+<img src="tela.svg" width="800" alt="Futuro desenvolvedor full stack. Dos planos, para as telas. Folha de desenho técnico em que a planta vira três projetos de exemplo, cada um na cor da sua linguagem: a página de uma bicicleta urbana, feita com React e Next.js, onde o cliente escolhe a cor azul e põe a bicicleta na sacola; um app de corrida, feito com Flutter, que acompanha a corrida no mapa e comemora os 5 km, com o dock de navegação ampliado em detalhe; e um painel de administração, feito com Tauri, com indicadores, receita por plano em colunas, contas por plano em rosca, usuários ativos em linha e uma conta nova entrando na lista. Ao lado, a paleta: azul do TypeScript, verde do Dart e cobre do Rust.">
 
-<img src="tela.svg" width="800" alt="Uma janela de navegador em localhost:3000 mostra o rascunho de uma página, com caixas tracejadas e medidas. Em poucos segundos o rascunho vira a tela pronta: título, texto, botão laranja e componentes de interface.">
+## Sobre mim
 
-Dos planos, para as telas.
+Sou desenvolvedor Front-End focado na criação de sites. Trabalho com tecnologias como React, TypeScript, JavaScript, Next.js e Tailwind CSS, buscando desenvolver interfaces com bom desempenho, organização e uma experiência agradável para o usuário.
+
+Tenho interesse em transformar ideias e necessidades de negócios em soluções digitais profissionais, desde landing pages até sites completos e personalizados. Estou constantemente aprimorando meus conhecimentos em desenvolvimento web e buscando novos projetos e oportunidades para crescer profissionalmente na área de tecnologia. 
 
 </div>
 
 <details lang="en">
-<summary>Read in English</summary>
+<summary><code>Read in English</code></summary>
 
 Future full stack developer.
 
@@ -23,16 +25,6 @@ I'm interested in turning ideas and business needs into professional digital sol
 
 </details>
 
-<div lang="pt-BR">
-
-## Sobre mim
-
-Sou desenvolvedor Front-End focado na criação de sites. Trabalho com tecnologias como React, TypeScript, JavaScript, Next.js e Tailwind CSS, buscando desenvolver interfaces com bom desempenho, organização e uma experiência agradável para o usuário.
-
-Tenho interesse em transformar ideias e necessidades de negócios em soluções digitais profissionais, desde landing pages até sites completos e personalizados. Estou constantemente aprimorando meus conhecimentos em desenvolvimento web e buscando novos projetos e oportunidades para crescer profissionalmente na área de tecnologia. 
-
-</div>
-
 ## Stack
 
 <table>
@@ -40,9 +32,9 @@ Tenho interesse em transformar ideias e necessidades de negócios em soluções 
     <th scope="row" align="left">Web</th>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Cvitest%2Csentry&amp;perline=5&amp;theme=dark">
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Cvitest%2Csentry&amp;perline=5&amp;theme=light">
-        <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Cvitest%2Csentry&amp;perline=5&amp;theme=light" width="228" alt="TypeScript, JavaScript, HTML, CSS, React, Next.js, Vite, Tailwind CSS, Vitest, Sentry">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Cvitest&amp;perline=5&amp;theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Cvitest&amp;perline=5&amp;theme=light">
+        <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Creact%2Cnextjs%2Cvite%2Ctailwind%2Cvitest&amp;perline=5&amp;theme=light" width="228" alt="TypeScript, JavaScript, HTML, CSS, React, Next.js, Vite, Tailwind CSS, Vitest">
       </picture><br>
     </td>
   </tr>
@@ -70,9 +62,9 @@ Tenho interesse em transformar ideias e necessidades de negócios em soluções 
     <th scope="row" align="left">API</th>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cjava%2Cspring%2Cmaven%2Cdiscordjs&amp;perline=5&amp;theme=dark">
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Cjava%2Cspring%2Cmaven%2Cdiscordjs&amp;perline=5&amp;theme=light">
-        <img src="https://skillicons.dev/icons?i=nodejs%2Cjava%2Cspring%2Cmaven%2Cdiscordjs&amp;perline=5&amp;theme=light" width="228" alt="Node.js, Java, Spring Boot, Maven, discord.js">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cjava%2Cspring&amp;perline=5&amp;theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Cjava%2Cspring&amp;perline=5&amp;theme=light">
+        <img src="https://skillicons.dev/icons?i=nodejs%2Cjava%2Cspring&amp;perline=5&amp;theme=light" width="134" alt="Node.js, Java, Spring Boot">
       </picture><br>
     </td>
   </tr>
@@ -80,19 +72,20 @@ Tenho interesse em transformar ideias e necessidades de negócios em soluções 
     <th scope="row" align="left">SQL</th>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Csqlite&amp;perline=5&amp;theme=dark">
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql%2Csqlite&amp;perline=5&amp;theme=light">
-        <img src="https://skillicons.dev/icons?i=mysql%2Csqlite&amp;perline=5&amp;theme=light" width="87" alt="MySQL, SQLite">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql&amp;perline=5&amp;theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql&amp;perline=5&amp;theme=light">
+        <img src="https://skillicons.dev/icons?i=mysql&amp;perline=5&amp;theme=light" width="40" alt="MySQL">
       </picture><br>
+      MySQL
     </td>
   </tr>
   <tr>
     <th scope="row" align="left">Infra</th>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cnginx%2Cgithubactions%2Cgit%2Cgithub&amp;perline=5&amp;theme=dark">
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Cnginx%2Cgithubactions%2Cgit%2Cgithub&amp;perline=5&amp;theme=light">
-        <img src="https://skillicons.dev/icons?i=docker%2Cnginx%2Cgithubactions%2Cgit%2Cgithub&amp;perline=5&amp;theme=light" width="228" alt="Docker, Nginx, GitHub Actions, Git, GitHub">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cgithubactions%2Cgit%2Cgithub&amp;perline=5&amp;theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Cgithubactions%2Cgit%2Cgithub&amp;perline=5&amp;theme=light">
+        <img src="https://skillicons.dev/icons?i=docker%2Cgithubactions%2Cgit%2Cgithub&amp;perline=5&amp;theme=light" width="181" alt="Docker, GitHub Actions, Git, GitHub">
       </picture><br>
     </td>
   </tr>

@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" role="img" aria-labelledby="titulo">
+  <title id="titulo">O rascunho de uma página vira a tela pronta numa janela de navegador</title>
+  <style>
+    svg { --pagina: #ffffff; --barra: #f6f8fa; --borda: #d0d7de; --texto: #1f2328; --suave: #8c959f; --url: #57606a; --pontos: #afb8c1; --superficie: #f6f8fa; --laranja: #b85a00; }
+    @media (prefers-color-scheme: dark) {
+      svg { --pagina: #0d1117; --barra: #161b22; --borda: #30363d; --texto: #e6edf3; --suave: #6e7681; --url: #8d96a0; --pontos: #484f58; --superficie: #161b22; }
+    }
+    .pagina { fill: var(--pagina); stroke: var(--borda); }
+    .barra { fill: var(--barra); }
+    .linha { stroke: var(--borda); }
+    .ponto { fill: var(--pontos); }
+    .url { fill: var(--url); font: 11.5px ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; }
+    .texto { fill: var(--texto); }
+    .suave { fill: var(--suave); }
+    .laranja { fill: var(--laranja); }
+    .contorno { fill: none; stroke: var(--borda); stroke-width: 1.5; }
+    .superficie { fill: var(--superficie); stroke: var(--borda); }
+    .trilho { fill: var(--borda); }
+    .branco { fill: #ffffff; }
+    .fio { fill: none; stroke: var(--suave); stroke-width: 1.5; stroke-dasharray: 5 4; }
+    .medida { stroke: var(--laranja); stroke-width: 1.5; }
+    .numero { fill: var(--laranja); font: 600 10.5px ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; }
+
+    /* O estado sem animação é a tela pronta. A animação parte do rascunho, toca uma vez e acaba em uns 3 s. */
+    .r { animation: entra .5s cubic-bezier(.2, .7, .2, 1) both; animation-delay: calc(1.6s + var(--d) * .14s); }
+    .w { opacity: 0; animation: sai .4s ease both; animation-delay: calc(1.6s + var(--d) * .14s); }
+    .nota { opacity: 0; animation: sai .4s ease both; animation-delay: 1.3s; }
+    @keyframes entra { from { opacity: 0; transform: translateY(6px); } }
+    @keyframes sai { from { opacity: 1; } to { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .r, .w, .nota { animation: none; } }
+  </style>
+
+  <!-- janela do navegador -->
+  <rect class="pagina" x=".5" y=".5" width="799" height="319" rx="12"/>
+  <path class="barra" d="M12.5 1H787.5A11.5 11.5 0 0 1 799 12.5V36H1V12.5A11.5 11.5 0 0 1 12.5 1Z"/>
+  <path class="linha" d="M1 36.5H799"/>
+  <circle class="ponto" cx="22" cy="18.5" r="5"/>
+  <circle class="ponto" cx="40" cy="18.5" r="5"/>
+  <circle class="ponto" cx="58" cy="18.5" r="5"/>
+  <rect class="pagina" x="84" y="8.5" width="260" height="20" rx="10"/>
+  <text class="url" x="100" y="22.5">localhost:3000</text>
+
+  <!-- o plano: caixas tracejadas -->
+  <g class="w" style="--d:0">
+    <rect class="fio" x="40" y="60" width="24" height="24" rx="6"/>
+    <rect class="fio" x="72" y="68" width="72" height="8" rx="4"/>
+    <rect class="fio" x="520" y="68" width="48" height="8" rx="4"/>
+    <rect class="fio" x="584" y="68" width="48" height="8" rx="4"/>
+    <rect class="fio" x="648" y="68" width="48" height="8" rx="4"/>
+    <rect class="fio" x="712" y="58" width="48" height="28" rx="6"/>
+  </g>
+  <g class="w" style="--d:1">
+    <rect class="fio" x="40" y="118" width="320" height="20" rx="4"/>
+    <rect class="fio" x="40" y="146" width="240" height="20" rx="4"/>
+  </g>
+  <g class="w" style="--d:2">
+    <rect class="fio" x="40" y="190" width="300" height="8" rx="4"/>
+    <rect class="fio" x="40" y="206" width="280" height="8" rx="4"/>
+    <rect class="fio" x="40" y="222" width="220" height="8" rx="4"/>
+  </g>
+  <g class="w" style="--d:3">
+    <rect class="fio" x="40" y="254" width="128" height="36" rx="8"/>
+    <rect class="fio" x="180" y="254" width="112" height="36" rx="8"/>
+  </g>
+  <g class="w" style="--d:4">
+    <rect class="fio" x="440" y="108" width="320" height="182" rx="12"/>
+    <path class="fio" d="M440 108L760 290M760 108L440 290"/>
+  </g>
+
+  <!-- as medidas do plano -->
+  <g class="nota">
+    <path class="medida" d="M40 106H360M40 101V111M360 101V111"/>
+    <text class="numero" x="188" y="99">320</text>
+    <path class="medida" d="M372 166V190M367 166H377M367 190H377"/>
+    <text class="numero" x="382" y="182">24</text>
+  </g>
+
+  <!-- a tela pronta -->
+  <g class="r" style="--d:0">
+    <rect class="laranja" x="40" y="60" width="24" height="24" rx="6"/>
+    <rect class="texto" x="72" y="68" width="72" height="8" rx="4"/>
+    <rect class="suave" x="520" y="68" width="48" height="8" rx="4"/>
+    <rect class="suave" x="584" y="68" width="48" height="8" rx="4"/>
+    <rect class="suave" x="648" y="68" width="48" height="8" rx="4"/>
+    <rect class="contorno" x="712.75" y="58.75" width="46.5" height="26.5" rx="6" style="stroke: var(--laranja)"/>
+    <rect class="laranja" x="724" y="68" width="24" height="8" rx="4"/>
+  </g>
+  <g class="r" style="--d:1">
+    <rect class="texto" x="40" y="118" width="320" height="20" rx="4"/>
+    <rect class="texto" x="40" y="146" width="240" height="20" rx="4"/>
+  </g>
+  <g class="r" style="--d:2">
+    <rect class="suave" x="40" y="190" width="300" height="8" rx="4"/>
+    <rect class="suave" x="40" y="206" width="280" height="8" rx="4"/>
+    <rect class="suave" x="40" y="222" width="220" height="8" rx="4"/>
+  </g>
+  <g class="r" style="--d:3">
+    <rect class="laranja" x="40" y="254" width="128" height="36" rx="8"/>
+    <rect class="branco" x="64" y="268" width="80" height="8" rx="4"/>
+    <rect class="contorno" x="180.75" y="254.75" width="110.5" height="34.5" rx="8"/>
+    <rect class="suave" x="204" y="268" width="64" height="8" rx="4"/>
+  </g>
+  <g class="r" style="--d:4">
+    <rect class="superficie" x="440.5" y="108.5" width="319" height="181" rx="12"/>
+  </g>
+  <g class="r" style="--d:5">
+    <rect class="laranja" x="468" y="138" width="40" height="20" rx="10"/>
+    <circle class="branco" cx="498" cy="148" r="7"/>
+    <rect class="suave" x="524" y="144" width="140" height="8" rx="4"/>
+  </g>
+  <g class="r" style="--d:6">
+    <rect class="trilho" x="468" y="194" width="200" height="4" rx="2"/>
+    <rect class="laranja" x="468" y="194" width="128" height="4" rx="2"/>
+    <circle cx="596" cy="196" r="8" style="fill: var(--superficie); stroke: var(--laranja); stroke-width: 2.5"/>
+    <rect class="texto" x="688" y="192" width="44" height="8" rx="4"/>
+  </g>
+  <g class="r" style="--d:7">
+    <rect class="laranja" x="468" y="234" width="20" height="20" rx="5"/>
+    <path d="M472.5 244.5l4 4 7.5-8.5" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect class="suave" x="500" y="240" width="160" height="8" rx="4"/>
+  </g>
+</svg>
